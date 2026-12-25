@@ -2,9 +2,10 @@
 <p align="center"><b>Data Science - AI/ML - Leader · Author · Lecturer · Instructor · Consultant · Open to Opportunities · Researcher</b></p>
 <p align="center">
 Research-driven technologist bridging scientific rigor with applied AI leadership.<br/>
-Available for consulting, training, and collaborative projects across the full AI/data stack.
+Available for consulting, training, and collaborative projects across the full AI/data stack. 
 </p>
 <p align="center">
+  🚀<a href="https://anish-chapagain-ai-engineering.nepaliworld-5551.chatgpt.site">Applied AI Engineering | AI Leadership, Consulting & Innovation</a> .
   <a href="mailto:anishchapagain@gmail.com">📧 anishchapagain@gmail.com</a> ·
   <a href="https://www.linkedin.com/in/anish-chapagain-a581386">LinkedIn</a> ·
   <a href="https://scholar.google.com/citations?user=UjJFtuIAAAAJ&hl=en">Google Scholar</a> ·
@@ -172,3 +173,26 @@ Python · Django · Flask · Shell Scripting · Regex · XPath · CSS Selectors 
 <img src="https://play-lh.googleusercontent.com/mUlaWjQsKr6guWoqSbax57X6gRq9qxWFfA0W_Sury0aV4fqF23mc1Lzkbt2Hrnpj2A" width="140" height="160" alt="Sadhguru"/>
 </p>
 <hr/>
+
+### 🤖 Explore My Profile with AI
+
+Learn more about my professional background, AI engineering expertise, research, publications, open-source contributions, and collaboration opportunities using your preferred AI assistant.
+
+Copy and use the following prompt:
+
+> Research the professional profile of Anish Chapagain,
+> an Applied AI Engineer, AI Lead, Technical Consultant,
+> Author, and Educator.
+>
+> GitHub: https://github.com/anishchapagain
+>
+> Explore his publicly available projects, publications,
+> technical expertise, leadership experience, and
+> potential collaboration opportunities.
+>
+> Focus on Applied AI, Agentic AI, LLMs, MCP, RAG,
+> Machine Learning, and Data Engineering.
+>
+> Provide a balanced, evidence-based professional
+> overview with verifiable sources and citations.
+> Avoid unsupported claims.
